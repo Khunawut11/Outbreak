@@ -1,0 +1,54 @@
+{
+  "properties": {
+    "ModelMeshCFrame": [
+      -0.0000152587890625,
+      0.0,
+      3.814697265625e-6,
+      0.9999995827674866,
+      0.0,
+      7.450580596923828e-8,
+      0.0,
+      1.0,
+      0.0,
+      -7.450580596923828e-8,
+      0.0,
+      0.9999995827674866
+    ],
+    "SlimNormalizationData": {
+      "SharedString": ""
+    },
+    "SerializedOverrides": {
+      "BinaryString": ""
+    },
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "WorldPivotData": {
+      "OptionalCFrame": {
+        "position": [
+          -10.7735405,
+          1.5991949,
+          23.50666
+        ],
+        "orientation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "className": "Tool"
+}

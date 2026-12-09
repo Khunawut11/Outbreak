@@ -1,0 +1,13 @@
+{
+  "properties": {
+    "ExplorerIconContent": {
+      "Content": "None"
+    },
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  },
+  "attributes": {
+    "CategoryKey": "totalKills"
+  }
+}

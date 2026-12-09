@@ -1,0 +1,12 @@
+{
+  "properties": {
+    "Sandboxed": true,
+    "Capabilities": {
+      "SecurityCapabilities": 17996771963439872
+    },
+    "SourceAssetId": 4453855787.0,
+    "SerializedOverrides": {
+      "BinaryString": ""
+    }
+  }
+}
